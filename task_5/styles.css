@@ -1,0 +1,190 @@
+/* ---------- Сбросы ---------- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #f4f6f9;
+    color: #1f2933;
+    line-height: 1.6;
+    transition: font-family 0.2s ease;
+}
+
+/* ---------- Шрифты ---------- */
+
+/* Официальный шрифт (IT-компания, без засечек, системный) */
+body.font-official {
+    font-family: "Roboto", Arial, sans-serif;
+}
+
+/* Вариант 1 — Roboto */
+body.font-variant1 {
+    font-family: "Roboto Condensed", "Roboto", Arial, sans-serif;
+}
+
+/* Вариант 2 — Open Sans */
+body.font-variant2 {
+    font-family: "Open Sans", "Segoe UI", Arial, sans-serif;
+}
+
+/* Вариант 3 — Montserrat */
+body.font-variant3 {
+    font-family: "Montserrat", "Trebuchet MS", sans-serif;
+}
+
+/* Вариант 4 — Merriweather (антиква) */
+body.font-variant4 {
+    font-family: "Merriweather", Georgia, "Times New Roman", serif;
+}
+
+/* Вариант 5 — PT Sans */
+body.font-variant5 {
+    font-family: "PT Sans", Arial, sans-serif;
+}
+
+/* ---------- Шапка ---------- */
+.page-header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e40af 100%);
+    color: #ffffff;
+    padding: 3rem 1.5rem 2.5rem;
+    text-align: center;
+}
+
+.page-header h1 {
+    margin: 0 0 0.5rem;
+    font-size: clamp(1.75rem, 4vw, 2.75rem);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.page-header .subtitle {
+    margin: 0;
+    font-size: 1rem;
+    opacity: 0.9;
+    max-width: 40rem;
+    margin-inline: auto;
+}
+
+/* ---------- Переключатель шрифтов ---------- */
+.font-switcher {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 1.5rem;
+    background: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.switcher-label {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-right: 0.5rem;
+}
+
+.font-btn {
+    padding: 0.4rem 0.9rem;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #1f2933;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-family: inherit;
+    transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.font-btn:hover {
+    background: #eff6ff;
+    border-color: #93c5fd;
+}
+
+.font-btn.active {
+    background: #1e40af;
+    border-color: #1e40af;
+    color: #ffffff;
+}
+
+/* ---------- Контент ---------- */
+.content {
+    max-width: 52rem;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+    display: grid;
+    gap: 1.25rem;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 1.5rem 1.75rem;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+}
+
+.card h2 {
+    margin: 0 0 1rem;
+    font-size: 1.25rem;
+    color: #1e40af;
+    border-bottom: 2px solid #dbeafe;
+    padding-bottom: 0.5rem;
+}
+
+.card p {
+    margin: 0;
+}
+
+/* ---------- Списки ---------- */
+.info-list {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.5rem 1.5rem;
+    margin: 0;
+}
+
+.info-list dt {
+    font-weight: 700;
+    color: #334155;
+}
+
+.info-list dd {
+    margin: 0;
+    color: #1f2933;
+}
+
+.contact-list {
+    margin: 0;
+    padding-left: 1.25rem;
+}
+
+.contact-list li {
+    margin-bottom: 0.35rem;
+}
+
+/* ---------- Подвал ---------- */
+.page-footer {
+    text-align: center;
+    padding: 1.5rem;
+    color: #64748b;
+    font-size: 0.875rem;
+}
+
+/* ---------- Адаптив ---------- */
+@media (max-width: 600px) {
+    .info-list {
+        grid-template-columns: 1fr;
+    }
+    .info-list dt {
+        margin-top: 0.5rem;
+    }
+    .font-switcher {
+        position: static;
+    }
+}
